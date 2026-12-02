@@ -1,0 +1,32 @@
+include: package:flutter_lints/flutter.yaml
+
+code-style:
+  format: true
+
+plugins:
+  riverpod_lint: ^3.1.8
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - windows/**
+    - "**/*.freezed.dart"
+    - "**/*.g.dart"
+    - "**/*.chopper.dart"
+    - "**/*.gen.dart"
+
+linter:
+  rules:
+    always_declare_return_types: true
+    always_put_required_named_parameters_first: true
+    always_specify_types: true
+    always_use_package_imports: true
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+
+formatter:
+  page_width: 120

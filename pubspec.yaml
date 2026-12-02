@@ -1,0 +1,128 @@
+name: treasure_hunters
+description: "A 2D pirate pixel-art platformer built with Flutter and Flame."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flame: ^1.38.2
+  flame_audio: ^2.12.2
+  flame_riverpod: ^5.5.5
+  flame_tiled: ^3.1.2
+  flutter:
+    sdk: flutter
+  flutter_hooks: ^0.21.3+1
+  freezed_annotation: ^3.1.0
+  go_router: ^18.1.2
+  hive_ce: ^2.22.0
+  hive_ce_flutter: ^2.5.0
+  hooks_riverpod: ^3.4.3
+  riverpod_annotation: ^4.0.7
+  talker_flutter: ^5.2.0
+  talker_riverpod_logger: ^5.2.0
+  window_manager: ^0.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^4.0.9
+  build_runner: ^2.16.2
+  flutter_gen_runner: ^5.13.0+1
+  freezed: ^4.0.3
+  go_router_builder: ^4.5.3
+  hive_ce_generator: ^1.11.3
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    # audios
+    - assets/audios/music/
+    - assets/audios/sfx/enemies/
+    - assets/audios/sfx/enemies/crabby/
+    - assets/audios/sfx/enemies/fierce_tooth/
+    - assets/audios/sfx/enemies/pink_star/
+    - assets/audios/sfx/items/pickup/
+    - assets/audios/sfx/items/use/
+    - assets/audios/sfx/player/
+    - assets/audios/sfx/player/sword/
+    - assets/audios/sfx/traps/cannon/
+    - assets/audios/sfx/traps/seashell/
+    - assets/audios/sfx/traps/spikes/
+    - assets/audios/sfx/traps/totem/
+    - assets/audios/sfx/treasures/pickup/
+    - assets/audios/sfx/ui/
+
+    # images
+    - assets/images/controllers/keyboard/
+    - assets/images/spritesheets/captain clown nose/dust particles/
+    - assets/images/spritesheets/captain clown nose/sword/
+    - assets/images/spritesheets/captain clown nose/sword/effects/
+    - assets/images/spritesheets/captain clown nose/with sword/
+    - assets/images/spritesheets/captain clown nose/without sword/
+    - assets/images/spritesheets/destructibles/barrel/gold/
+    - assets/images/spritesheets/destructibles/barrel/iron/
+    - assets/images/spritesheets/destructibles/barrel/ruby/
+    - assets/images/spritesheets/destructibles/box/gold/
+    - assets/images/spritesheets/destructibles/box/iron/
+    - assets/images/spritesheets/destructibles/box/ruby/
+    - assets/images/spritesheets/dialogues/
+    - assets/images/spritesheets/items/chest key/
+    - assets/images/spritesheets/items/chest key/effects/
+    - assets/images/spritesheets/items/potions/
+    - assets/images/spritesheets/items/potions/effects/
+    - assets/images/spritesheets/treasures/chest/
+    - assets/images/spritesheets/treasures/coins/
+    - assets/images/spritesheets/treasures/coins/effects/
+    - assets/images/spritesheets/treasures/diamonds/
+    - assets/images/spritesheets/treasures/diamonds/effects/
+    - assets/images/spritesheets/treasures/golden skull/
+    - assets/images/spritesheets/treasures/golden skull/effects/
+    - assets/images/spritesheets/treasures/map/
+    - assets/images/spritesheets/treasures/map/effects/
+    - assets/images/spritesheets/the crusty crew/crabby/
+    - assets/images/spritesheets/the crusty crew/crabby/effects/
+    - assets/images/spritesheets/the crusty crew/fierce tooth/
+    - assets/images/spritesheets/the crusty crew/fierce tooth/effects/
+    - assets/images/spritesheets/the crusty crew/pink star/
+    - assets/images/spritesheets/the crusty crew/pink star/effects/
+    - assets/images/spritesheets/traps/cannon/
+    - assets/images/spritesheets/traps/cannon/ball/
+    - assets/images/spritesheets/traps/cannon/effects/
+    - assets/images/spritesheets/traps/seashell/
+    - assets/images/spritesheets/traps/seashell/pearl/
+    - assets/images/spritesheets/traps/spikes/
+    - assets/images/spritesheets/traps/totem/blue/bottom/
+    - assets/images/spritesheets/traps/totem/blue/top/
+    - assets/images/spritesheets/traps/totem/green/bottom/
+    - assets/images/spritesheets/traps/totem/green/top/
+    - assets/images/spritesheets/traps/totem/red/bottom/
+    - assets/images/spritesheets/traps/totem/red/top/
+    - assets/images/spritesheets/traps/totem/wood spike/
+    - assets/images/spritesheets/wood and paper ui/life bars/
+    - assets/images/spritesheets/wood and paper ui/small text/
+    - assets/images/spritesheets/wood and paper ui/sprites/
+    - assets/tiled/
+    - assets/tiled/tilesets/
+
+flutter_gen:
+  output: lib/core/assets/
+  line_length: 120
+
+  assets:
+    exclude:
+      - "*/**.bak"
+
+flutter_launcher_icons:
+  android: false
+  ios: false
+  image_path: "assets/icons/app_icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    icon_size: 256
